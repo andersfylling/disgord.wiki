@@ -23,7 +23,7 @@ For `user3` it is mentioned that the code waits for a timeout. This timeout is e
 session, err := disgord.NewSession(&disgord.Config{
   Token: os.Getenv("DISCORD_BOT_TOKEN"),
   HTTPClient: &http.Client{
-    Timeout: time.Second * 5, // 5 seconds
+    Timeout: time.Second * 5, // max timeout on requests: 5 seconds
   }
 })
 ```

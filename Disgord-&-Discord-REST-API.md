@@ -37,3 +37,5 @@ session, err := disgord.NewSession(&disgord.Config{
 ```
 
 ![Sequence diagram](https://svgshare.com/i/5q4)
+
+This means that the `user` can either be `nil` or a valid `*User` pointer.

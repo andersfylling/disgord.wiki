@@ -1,4 +1,4 @@
-Quick example to get some random users.
+## Example to retrieve a user
 ```go
 session, err := disgord.NewSession(&disgord.Config{
   Token: os.Getenv("DISCORD_BOT_TOKEN"),

@@ -1,3 +1,4 @@
+Quick example to get some random users.
 ```go
 session, err := disgord.NewSession(&disgord.Config{
   Token: os.Getenv("DISCORD_BOT_TOKEN"),
@@ -34,6 +35,26 @@ session, err := disgord.NewSession(&disgord.Config{
   Token: os.Getenv("DISCORD_BOT_TOKEN"),
   CancelRequestWhenRateLimited: true,
 })
+```
+
+## Async logic
+```go
+
+// request a user from the discord REST API
+userID := snowflake.NewID(228846961774559232)
+userChan := session.User(userID) // sends a request to discord
+go func() {
+  select {
+  case user, ok := <-userChan:
+    if user == nil || !ok {
+      panic("something went wrong")
+    }
+
+    fmt.Println("Username: " + user.Username)
+  }
+}()
+// OUTPUT
+// > Username: Podrick
 ```
 
 ![Sequence diagram](https://svgshare.com/i/5q4)

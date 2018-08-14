@@ -34,3 +34,5 @@ There isn't a official script for this. Especially since I don't want to avoid s
 
 # Asking for help
 When not writing an issue that contributes to this library, add the prefix [help] in your title. Failure to do so will make your issue considered a low priority as you don't read the documentation.
+
+# Issue template

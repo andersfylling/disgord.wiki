@@ -29,4 +29,4 @@ Every contribution, except the wiki pages, require pull requests. If you do subm
 Also if you do provide new functionality, give a statement why it should be added. 
 
 # Asking for help
-When not writing an issue that contributes to this library, add the prefix [help] in your title. Failure to do so will mark your issue as a low priority.
+When not writing an issue that contributes to this library, add the prefix [help] in your title. Failure to do so will make your issue considered a low priority as you don't read the documentation.

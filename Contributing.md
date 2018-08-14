@@ -12,7 +12,7 @@ Each endpoints must have:
 4. link to discord docs 
 5. date reviewed / created / modified
 6. optional comment
-![](https://imgur.com/a/Hxfyn2r)
+![](https://i.imgur.com/K63JxkC.png)
 
 ### Discord data structures
 Each data structure must have:

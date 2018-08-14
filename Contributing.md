@@ -12,6 +12,7 @@ Each endpoints must have:
 4. link to discord docs 
 5. date reviewed / created / modified
 6. optional comment
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/Hxfyn2r"><a href="//imgur.com/Hxfyn2r"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ### Discord data structures
 Each data structure must have:

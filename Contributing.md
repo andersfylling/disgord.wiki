@@ -1,5 +1,3 @@
-# General
-
 ## Formatting / code style
 Follow the GoLang fmt for formatting.
 

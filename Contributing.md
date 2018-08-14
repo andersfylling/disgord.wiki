@@ -33,6 +33,6 @@ Also if you do provide new functionality, give a statement why it should be adde
 There isn't a official script for this. Especially since I don't want to avoid spamming the Discord API. I suggest writing a small script to test your contribution specifically. I am interesting in automating pull requests by auto generating a bot with the PR content and automatically create a discord channel to verify changes / reliability of the PR (or something, seriously open for suggestions here).
 
 # Asking for help
-When not writing an issue that contributes to this library, add the prefix [help] in your title. Failure to do so will make your issue considered a low priority as you don't read the documentation.
+When not writing an issue that contributes to this library, add the prefix [help] in your title. Failure to do so will make your issue considered a low priority.
 
 # Issue template

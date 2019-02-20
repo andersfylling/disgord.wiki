@@ -27,8 +27,9 @@ To get your bot up and running you must create a Discord application and retriev
 ![Imgur](https://i.imgur.com/B81iFv9.png)
 
 #### 9. Add the bot to your server/guild, or send this link to a friend so they can add it (only the owner can add it)
-> Note! you must replace {{client.id}} in the following URL, with your client ID from step 8
+You can call `client.CreateBotURL()` to get the URL or you can manipulate the following:
 
 https://discordapp.com/oauth2/authorize?&client_id={{client.id}}&scope=bot&permissions=0
+> Note! you must replace {{client.id}} in the following URL, with your client ID from step 8. And remember to add your permission value if you have any.
 
-That's it!
+#### That's it!

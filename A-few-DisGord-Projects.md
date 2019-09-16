@@ -1,6 +1,3 @@
-# Projects using DisGord
-Below is a few projects that uses DisGord.
-
 ## Bots
 
 #### 1. [jfoster/discord-set-slowmode-bot](https://github.com/jfoster/discord-set-slowmode-bot)

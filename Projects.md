@@ -5,6 +5,9 @@ Below is a few projects that uses DisGord.
 
 #### 1. [jfoster/discord-set-slowmode-bot](https://github.com/jfoster/discord-set-slowmode-bot)
 Simple bot that lets you change the slow mode rate by a command
+
+#### 2. [Kratos](https://kratos.gg)
+Kratos is a discord bot that covers every aspect of your discord server's needs.
     
     
 ## Frameworks / wrappers

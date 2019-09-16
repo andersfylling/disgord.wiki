@@ -5,6 +5,9 @@ Simple bot that lets you change the slow mode rate by a command
 
 #### 2. [Kratos](https://kratos.gg)
 Kratos is a discord bot that covers every aspect of your discord server's needs.
+
+#### 3. [pazuzu156/persephone](https://github.com/pazuzu156/persephone)
+Persephone is a Discord bot that's used to interface with Lastfm, and is built to be used with the Untrodden Corrodors of Hades Discord server.
     
     
 ## Frameworks / wrappers

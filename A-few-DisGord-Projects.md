@@ -17,5 +17,5 @@ A plugin management and routing mechanism for DisGord
 #### 2. [Necroforger/dgrouter](https://github.com/Necroforger/dgrouter/tree/master/disgordrouter)
 Command router to simplify command routing in discord bots (DisGord and DiscordGo support)
     
-#### 3. [pazuzu156/aurora](https://github.com/pazuzu156/aurora)
+#### 3. [pazuzu156/atlas](https://github.com/pazuzu156/atlas)
 Command router for DisGord

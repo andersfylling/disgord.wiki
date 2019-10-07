@@ -1,35 +1,41 @@
 To get your bot up and running you must create a Discord application and retrieve your Client ID and Token. This tutorial will guide you through the mentioned Discord process.
 
-#### 1. Log into discordapp.com and navigate to developer portal
-![Imgur](https://i.imgur.com/2cqu7Tc.png?1)
+#### 1. Log into discordapp.com and navigate to developers => Developer Portal
+![Imgur](https://i.imgur.com/AOcukvl.png)
 
 #### 2. Click the "New Application" button to the right
-![Imgur](https://i.imgur.com/BIJ4qdN.png?1)
+![Imgur](https://i.imgur.com/w6UopwT.png)
 
-#### 3. Name you application/bot whatever you'd like
-![Imgur](https://i.imgur.com/fQGOMZp.png?1)
+#### 3. Name you application/bot whatever you'd like and click Create
+![Imgur](https://i.imgur.com/czZlV6a.png)
 
 #### 4. Navigate to the "bot" section, in the menu to the left
-![Imgur](https://i.imgur.com/XvWaBA7.png?1)
+![Imgur](https://i.imgur.com/PFsYbna.png)
 
-#### 5. Click the "add bot" button to the right
-![Imgur](https://i.imgur.com/s07fssK.png?1)
+#### 5. Click the "add bot" button to the right and agree to whatever comes up
+![Imgur](https://i.imgur.com/aNXSPsM.png)
 
-#### 6. Confirm you want to go through with your action (it's okay)
-![Imgur](https://i.imgur.com/fRcrLJ6.png?1)
+#### 6. Now you can click "Copy" which will add the bot token to your clip board (which means you can hit Ctrl+v to paste it somewhere) or click "Reveal token" to manually copy it
+![Imgur](https://i.imgur.com/WCauuLq.png)
 
-#### 7. You can now find your bot token (click copy and save it somewhere)
-> This token is what you use in the BotToken field of disgord.Config
+#### 7. Add it to your DisGord config and print out the invite link
+```go
+func main() {
+    client := disgord.New(&disgord.Config{
+        BotToken: "NjMwNTc0ODM5NTU5ODgwNzI1.XZqVmg.BxkYm3Rr1If02-n9kJL6svAHTyA", // <= paste token here
+        Logger: disgord.DefaultLogger(false),
+    })
+    // connect, and stay connected until a system interrupt takes place
+    defer client.StayConnectedUntilInterrupted()
+    
+  inviteURL, err := client.CreateBotURL()
+  if err != nil {
+    panic(err)
+  }
+  fmt.Println(inviteURL)
 
-![Imgur](https://i.imgur.com/7w8jLZy.png?1)
+  setupBot(client)
+}
+```
 
-#### 8. Go back to the first page, "General Information", and copy your client ID
-![Imgur](https://i.imgur.com/B81iFv9.png)
-
-#### 9. Add the bot to your server/guild, or send this link to a friend so they can add it (only the owner can add it)
-You can call `client.CreateBotURL()` to get the URL or you can manipulate the following:
-
-https://discordapp.com/oauth2/authorize?&client_id={{client.id}}&scope=bot&permissions=0
-> Note! you must replace {{client.id}} in the following URL, with your client ID from step 8. And remember to add your permission value if you have any.
-
-#### That's it!
+#### Run your bot and you will get a link that you can click or send to other which will add the bot to your or their server!

@@ -38,4 +38,4 @@ func main() {
 }
 ```
 
-#### Run your bot and you will get a link that you can click or send to other which will add the bot to your or their server!
+#### 8. Run your bot and you will get a link that you can click or send to other which will add the bot to your or their server!

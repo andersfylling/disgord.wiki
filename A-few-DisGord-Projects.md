@@ -11,11 +11,8 @@ Persephone is a Discord bot that's used to interface with Lastfm, and is built t
     
     
 ## Frameworks / wrappers
-#### 1. [NyanKiyoshi/disgord-plugin-router](https://github.com/NyanKiyoshi/disgord-plugin-router)
-A plugin management and routing mechanism for DisGord
-    
-#### 2. [Necroforger/dgrouter](https://github.com/Necroforger/dgrouter/tree/master/disgordrouter)
+#### 1. [Necroforger/dgrouter](https://github.com/Necroforger/dgrouter/tree/master/disgordrouter)
 Command router to simplify command routing in discord bots (DisGord and DiscordGo support)
     
-#### 3. [pazuzu156/atlas](https://github.com/pazuzu156/atlas)
+#### 2. [pazuzu156/atlas](https://github.com/pazuzu156/atlas)
 Command router for DisGord

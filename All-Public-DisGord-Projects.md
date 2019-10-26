@@ -1,4 +1,4 @@
-# 23 Public DisGord Projects
+# Public DisGord Projects (23)
 > This is a basic list of all _public github_ projects that uses DisGord
 
 1.	[andersfylling/ccdb](https://github.com/andersfylling/ccdb)

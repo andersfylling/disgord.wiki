@@ -1,4 +1,4 @@
-# Public DisGord Projects
+# 23 Public DisGord Projects
 > This is a basic list of all _public github_ projects that uses DisGord
 
 1.	[andersfylling/ccdb](https://github.com/andersfylling/ccdb)
@@ -12,15 +12,15 @@
 9.	[Necroforger/dgrouter](https://github.com/Necroforger/dgrouter)
 10.	[Starz0r/GLaDOS](https://github.com/Starz0r/GLaDOS)
 11.	[dev-schueppchen/bot](https://github.com/dev-schueppchen/bot)
-12.	[jfoster/discord-slowmode-bot](https://github.com/jfoster/discord-slowmode-bot)
-13.	[polaron/aurora](https://github.com/polaron/aurora)
-14.	[yyewolf/Yebot-Go](https://github.com/yyewolf/Yebot-Go)
-15.	[bottleneckco/discord-radio](https://github.com/bottleneckco/discord-radio)
-16.	[Dustyvf/wipDiscordBot](https://github.com/Dustyvf/wipDiscordBot)
-17.	[BecauseOfProg/boite-a-bois](https://github.com/BecauseOfProg/boite-a-bois)
-18.	[Dustyvf/simple-dadbot](https://github.com/Dustyvf/simple-dadbot)
-19.	[Dustyvf/dustys-Discord-Music-Bot](https://github.com/Dustyvf/dustys-Discord-Music-Bot)
-20.	[yittoo/wdb-bot](https://github.com/yittoo/wdb-bot)
-21.	[yyewolf/dca-disgord](https://github.com/yyewolf/dca-disgord)
-22.	[pazuzu156/persephone](https://github.com/pazuzu156/persephone)
+12.	[polaron/aurora](https://github.com/polaron/aurora)
+13.	[yyewolf/Yebot-Go](https://github.com/yyewolf/Yebot-Go)
+14.	[Dustyvf/wipDiscordBot](https://github.com/Dustyvf/wipDiscordBot)
+15.	[BecauseOfProg/boite-a-bois](https://github.com/BecauseOfProg/boite-a-bois)
+16.	[Dustyvf/simple-dadbot](https://github.com/Dustyvf/simple-dadbot)
+17.	[Dustyvf/dustys-Discord-Music-Bot](https://github.com/Dustyvf/dustys-Discord-Music-Bot)
+18.	[bottleneckco/discord-radio](https://github.com/bottleneckco/discord-radio)
+19.	[jfoster/discord-slowmode-bot](https://github.com/jfoster/discord-slowmode-bot)
+20.	[yyewolf/dca-disgord](https://github.com/yyewolf/dca-disgord)
+21.	[pazuzu156/persephone](https://github.com/pazuzu156/persephone)
+22.	[yittoo/wdb-bot](https://github.com/yittoo/wdb-bot)
 23.	[NyanKiyoshi/disgord-plugin-router](https://github.com/NyanKiyoshi/disgord-plugin-router)

@@ -1,5 +1,5 @@
-# Public DisGord Projects (31)
-> This is a basic list of all _public github_ projects that uses DisGord
+# Public Disgord Projects (31)
+> This is a basic list of all _public github_ projects that uses Disgord
 
 1.	[andersfylling/ccdb](https://github.com/andersfylling/ccdb)
 2.	[Wobbley/event-bot](https://github.com/Wobbley/event-bot)

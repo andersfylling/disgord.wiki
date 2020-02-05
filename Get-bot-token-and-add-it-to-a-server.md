@@ -18,7 +18,7 @@ To get your bot up and running you must create a Discord application and retriev
 #### 6. Now you can click "Copy" which will add the bot token to your clip board (which means you can hit Ctrl+v to paste it somewhere) or click "Reveal token" to manually copy it
 ![Imgur](https://i.imgur.com/WCauuLq.png)
 
-#### 7. Add it to your DisGord config and print out the invite link
+#### 7. Add it to your Disgord config and print out the invite link
 ```go
 func main() {
   client := disgord.New(&disgord.Config{

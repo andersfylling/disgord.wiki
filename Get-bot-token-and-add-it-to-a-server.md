@@ -21,12 +21,11 @@ To get your bot up and running you must create a Discord application and retriev
 #### 7. Add it to your Disgord config and print out the invite link
 ```go
 func main() {
-  client := disgord.New(&disgord.Config{
+  client := disgord.New(disgord.Config{
     BotToken: "NjMwNTc0ODM5NTU5ODgwNzI1.XZqVmg.BxkYm3Rr1If02-n9kJL6svAHTyA", // <= paste token here
-    Logger: disgord.DefaultLogger(false),
   })
   // connect, and stay connected until a system interrupt takes place
-  defer client.StayConnectedUntilInterrupted()
+  defer client.Gateway().Connect()
     
   inviteURL, err := client.CreateBotURL()
   if err != nil {
